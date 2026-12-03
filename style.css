@@ -69,3 +69,46 @@ h3{
     border-radius: 10px;
 }
 
+/* ACCORDION */
+
+#qna-body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: navy;
+}
+
+.accordion {
+    max-width: 530px;
+    width: 100%;
+    background: lightblue;
+    margin: 0 15px;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.accordion .accordion-content {
+    border-radius: 4px;
+    background: black;
+    border: 1px solid black;
+}
+
+.accordion-content #header-acc{
+    display: flex;
+    min-height: 50px;
+    background-color: red;
+    padding: 0 15px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.accordion-content #header-acc .title {
+    font-size: 14px;
+    font-weight: 500;
+    color: gray;
+}
+
+.accordion-content .description {
+    padding: 0 15px;
+}
