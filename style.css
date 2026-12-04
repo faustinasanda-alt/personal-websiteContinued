@@ -71,36 +71,38 @@ h3{
 
 /* ACCORDION */
 
-#qna-body {
-    min-height: 100vh;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: navy;
-}
-
 .accordion {
     max-width: 530px;
     width: 100%;
     background: lightblue;
-    margin: 0 15px;
+    /*margin: 0 15px; */
+    margin-left: 150px;
+    margin-top: 50px;
     padding: 15px;
     border-radius: 8px;
+    box-shadow:  0 0 4px black;
 }
 
 .accordion .accordion-content {
+    margin: 10px 0;
     border-radius: 4px;
     background: black;
     border: 1px solid black;
 }
 
-.accordion-content #header-acc{
+.accordion-content #header-acc {
     display: flex;
     min-height: 50px;
     background-color: red;
     padding: 0 15px;
+    cursor: pointer;
     align-items: center;
-    justify-content: space-between;
+    justify-content: space-between; 
+}
+
+.accordion-content #header-acc i {
+    font-size: 15px;
+    color: aqua;
 }
 
 .accordion-content #header-acc .title {
@@ -110,5 +112,8 @@ h3{
 }
 
 .accordion-content .description {
+    font-size: 12px;
+    color: gray;
+    font-weight: 400;
     padding: 0 15px;
 }
